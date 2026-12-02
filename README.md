@@ -1,2 +1,3 @@
-# kick-arena-only
-Website deployed via GitHub Pages
+# Kick arena only
+
+Hosted on GitHub Pages.
